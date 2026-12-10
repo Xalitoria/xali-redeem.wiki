@@ -1,22 +1,13 @@
-### Getting Started
-- [Home](Home)
-- [Installation](Installation)
-- [Configuration](Configuration)
+**XaliRedeem**
 
-### Features
-- [Vouchers and Conditions](Vouchers-and-Conditions)
-- [Menus and Overflow](Menus-and-Overflow)
+Docs moved to [wiki.xalitoria.com](https://wiki.xalitoria.com/xali-redeem/).
 
-### Reference
-- [Commands and Permissions](Commands-and-Permissions)
-- [Placeholders](Placeholders)
-- [Public API](Public-API)
-
-### Support
-- [Troubleshooting](Troubleshooting)
-
-### Links
-- [Repository](https://github.com/Xalitoria/xali-redeem)
-- [README](https://github.com/Xalitoria/xali-redeem/blob/main/README.md)
-- [Releases](https://github.com/Xalitoria/xali-redeem/releases)
-- [Issues](https://github.com/Xalitoria/xali-redeem/issues)
+- [Overview](https://wiki.xalitoria.com/xali-redeem/)
+- [Installation](https://wiki.xalitoria.com/xali-redeem/installation/)
+- [Configuration](https://wiki.xalitoria.com/xali-redeem/configuration/)
+- [Vouchers and Conditions](https://wiki.xalitoria.com/xali-redeem/vouchers-and-conditions/)
+- [Menus and Overflow](https://wiki.xalitoria.com/xali-redeem/menus-and-overflow/)
+- [Commands and Permissions](https://wiki.xalitoria.com/xali-redeem/commands-and-permissions/)
+- [Placeholders](https://wiki.xalitoria.com/xali-redeem/placeholders/)
+- [Public API](https://wiki.xalitoria.com/xali-redeem/public-api/)
+- [Troubleshooting](https://wiki.xalitoria.com/xali-redeem/troubleshooting/)
